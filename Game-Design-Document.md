@@ -22,7 +22,7 @@ Welcome to the SushiNeko wiki!
 ### Game Design
 
 #### Objective
-Objective of the game is to grow fro + melanin while avoiding bad products!
+Objective of the game is to grow hair [fro] while avoiding bad products!
 
 #### Gameplay Mechanics
 [detail the game mechanics, do not include anything about theme/artwork]
@@ -40,7 +40,7 @@ A typical level would have a main character that one has chosen being manipulate
 
 #### Scenes
 * [list the different scenes/screens used in the game]
-The different scenes have themes and colorful backgrounds. Based on hair, melanin etc. The scenes are diff pastel backgrounds and one may even be inside of an avocado (unsure yet). 
+The different scenes have themes and colorful backgrounds. Based on hair, melanin etc. The scenes are different pastel backgrounds and one may even be inside of an avocado (unsure yet). 
 
 #### Controls/Input
 [describe the control scheme used in the game]
