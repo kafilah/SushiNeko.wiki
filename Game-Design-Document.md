@@ -22,7 +22,7 @@ Welcome to the SushiNeko wiki!
 ### Game Design
 
 #### Objective
-Objective of the game is to grow hair [fro] while avoiding bad products!
+Objective of the game is to grow hair [fro] by catching good products while avoiding bad products!
 
 #### Gameplay Mechanics
 [detail the game mechanics, do not include anything about theme/artwork]
